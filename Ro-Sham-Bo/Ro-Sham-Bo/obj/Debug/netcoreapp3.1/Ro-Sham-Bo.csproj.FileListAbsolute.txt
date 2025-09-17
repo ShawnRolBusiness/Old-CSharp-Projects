@@ -1,0 +1,13 @@
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.exe
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.deps.json
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.runtimeconfig.json
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.runtimeconfig.dev.json
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.dll
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\bin\Debug\netcoreapp3.1\Ro-Sham-Bo.pdb
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.csprojAssemblyReference.cache
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.AssemblyInfoInputs.cache
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.AssemblyInfo.cs
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.dll
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.pdb
+C:\Users\shlo0\source\repos\Ro-Sham-Bo\Ro-Sham-Bo\obj\Debug\netcoreapp3.1\Ro-Sham-Bo.genruntimeconfig.cache

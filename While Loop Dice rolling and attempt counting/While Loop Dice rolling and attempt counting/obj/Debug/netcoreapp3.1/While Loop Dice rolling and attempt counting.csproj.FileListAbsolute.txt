@@ -1,0 +1,13 @@
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.exe
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.deps.json
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.runtimeconfig.json
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.runtimeconfig.dev.json
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.dll
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\bin\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.pdb
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.csprojAssemblyReference.cache
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.AssemblyInfoInputs.cache
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.AssemblyInfo.cs
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.dll
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.pdb
+C:\Users\shlo0\source\repos\While Loop Dice rolling and attempt counting\While Loop Dice rolling and attempt counting\obj\Debug\netcoreapp3.1\While Loop Dice rolling and attempt counting.genruntimeconfig.cache

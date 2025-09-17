@@ -1,0 +1,13 @@
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.exe
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.deps.json
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.runtimeconfig.json
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.runtimeconfig.dev.json
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.dll
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\bin\Debug\netcoreapp3.1\Higher or Lower.pdb
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.csprojAssemblyReference.cache
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.AssemblyInfoInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.AssemblyInfo.cs
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.dll
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.pdb
+C:\Users\shlo0\Desktop\Projects\C#\Higher or Lower\Higher or Lower\obj\Debug\netcoreapp3.1\Higher or Lower.genruntimeconfig.cache

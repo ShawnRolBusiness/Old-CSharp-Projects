@@ -1,0 +1,13 @@
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.exe
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.deps.json
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.runtimeconfig.json
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.runtimeconfig.dev.json
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.dll
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\bin\Debug\netcoreapp3.1\Speed Dating with Aliens.pdb
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.csprojAssemblyReference.cache
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.AssemblyInfoInputs.cache
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.AssemblyInfo.cs
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.dll
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.pdb
+C:\Users\shlo0\source\repos\Speed Dating with Aliens\Speed Dating with Aliens\obj\Debug\netcoreapp3.1\Speed Dating with Aliens.genruntimeconfig.cache

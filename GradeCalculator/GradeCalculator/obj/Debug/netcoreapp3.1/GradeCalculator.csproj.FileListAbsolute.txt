@@ -1,0 +1,13 @@
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.exe
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.deps.json
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.runtimeconfig.json
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.runtimeconfig.dev.json
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.dll
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\bin\Debug\netcoreapp3.1\GradeCalculator.pdb
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.csprojAssemblyReference.cache
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.AssemblyInfoInputs.cache
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.AssemblyInfo.cs
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.dll
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.pdb
+C:\Users\shlo0\source\repos\GradeCalculator\GradeCalculator\obj\Debug\netcoreapp3.1\GradeCalculator.genruntimeconfig.cache

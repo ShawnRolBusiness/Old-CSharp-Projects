@@ -1,0 +1,15 @@
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.exe
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.deps.json
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.runtimeconfig.json
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.runtimeconfig.dev.json
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.dll
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\bin\Debug\netcoreapp3.1\HigherOrLowerUsingForms.pdb
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.csprojAssemblyReference.cache
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.Form1.resources
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.csproj.GenerateResource.cache
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.AssemblyInfoInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.AssemblyInfo.cs
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.dll
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.pdb
+C:\Users\shlo0\Desktop\Projects\C#\HigherOrLowerUsingForms\HigherOrLowerUsingForms\obj\Debug\netcoreapp3.1\HigherOrLowerUsingForms.genruntimeconfig.cache

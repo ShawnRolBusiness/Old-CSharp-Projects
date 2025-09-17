@@ -1,0 +1,15 @@
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.exe
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.deps.json
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.runtimeconfig.json
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.runtimeconfig.dev.json
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.dll
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\bin\Debug\netcoreapp3.1\FindTheNumber.pdb
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.csprojAssemblyReference.cache
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.Form1.resources
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.csproj.GenerateResource.cache
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.AssemblyInfoInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.AssemblyInfo.cs
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.dll
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.pdb
+C:\Users\shlo0\Desktop\Projects\C#\FindTheNumber\FindTheNumber\obj\Debug\netcoreapp3.1\FindTheNumber.genruntimeconfig.cache

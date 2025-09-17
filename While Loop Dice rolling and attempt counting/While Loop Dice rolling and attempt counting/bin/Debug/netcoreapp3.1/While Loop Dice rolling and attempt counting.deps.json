@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.1",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.1": {
+      "While Loop Dice rolling and attempt counting/1.0.0": {
+        "runtime": {
+          "While Loop Dice rolling and attempt counting.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "While Loop Dice rolling and attempt counting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

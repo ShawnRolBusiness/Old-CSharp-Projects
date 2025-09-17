@@ -1,0 +1,13 @@
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.csprojAssemblyReference.cache
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.AssemblyInfoInputs.cache
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.AssemblyInfo.cs
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.csproj.CoreCompileInputs.cache
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.exe
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.deps.json
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.runtimeconfig.json
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.runtimeconfig.dev.json
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.dll
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\bin\Debug\netcoreapp3.1\Simple Story Using Variables.pdb
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.dll
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.pdb
+C:\Users\shlo0\source\repos\Simple Story Using Variables\Simple Story Using Variables\obj\Debug\netcoreapp3.1\Simple Story Using Variables.genruntimeconfig.cache
